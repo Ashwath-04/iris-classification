@@ -1,0 +1,151 @@
+{
+  "random_state": 42,
+  "train_size": 120,
+  "test_size": 30,
+  "cv": "RepeatedStratifiedKFold(n_splits=5, n_repeats=10) on training set",
+  "averaging": "macro",
+  "selection_rule": "highest mean CV accuracy, ties broken by lowest CV std",
+  "best_model": "Support Vector Machine",
+  "models_tied_on_cv_score": [
+    "Support Vector Machine"
+  ],
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 0.9333333333333333,
+      "precision": 0.9333333333333332,
+      "recall": 0.9333333333333332,
+      "f1": 0.9333333333333332,
+      "cv_mean": 0.96,
+      "cv_std": 0.03223179934302287,
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          1,
+          9
+        ]
+      ]
+    },
+    "K-Nearest Neighbors": {
+      "accuracy": 0.9333333333333333,
+      "precision": 0.9444444444444445,
+      "recall": 0.9333333333333332,
+      "f1": 0.9326599326599326,
+      "cv_mean": 0.9541666666666667,
+      "cv_std": 0.038414768572053705,
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ]
+    },
+    "Decision Tree": {
+      "accuracy": 0.9333333333333333,
+      "precision": 0.9333333333333332,
+      "recall": 0.9333333333333332,
+      "f1": 0.9333333333333332,
+      "cv_mean": 0.9416666666666668,
+      "cv_std": 0.04166666666666668,
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          1,
+          9
+        ]
+      ]
+    },
+    "Random Forest": {
+      "accuracy": 0.9,
+      "precision": 0.9023569023569024,
+      "recall": 0.9,
+      "f1": 0.899749373433584,
+      "cv_mean": 0.9508333333333333,
+      "cv_std": 0.03697784622055633,
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ]
+    },
+    "Support Vector Machine": {
+      "accuracy": 0.9666666666666667,
+      "precision": 0.9696969696969697,
+      "recall": 0.9666666666666667,
+      "f1": 0.9665831244778612,
+      "cv_mean": 0.9633333333333333,
+      "cv_std": 0.035,
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          0,
+          10
+        ]
+      ]
+    }
+  },
+  "rf_feature_importance": {
+    "sepal_length": 0.11634850540739942,
+    "sepal_width": 0.014999733101994138,
+    "petal_length": 0.43146640568097017,
+    "petal_width": 0.4371853558096363
+  },
+  "best_model_permutation_importance": {
+    "sepal_length": 0.0033333333333333327,
+    "sepal_width": 0.052222222222222205,
+    "petal_length": 0.22666666666666666,
+    "petal_width": 0.28111111111111114
+  }
+}

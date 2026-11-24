@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+
+# --- Portfolio export policy: no datasets, no trained weights in git ---
+data/**
+!data/**/
+!data/**/README.md
+!data/**/.gitkeep
+models/*.joblib
+*.pt
+*.pth
+*.onnx
+*.npz
+mlflow.db
+.venv/

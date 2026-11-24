@@ -1,0 +1,33 @@
+Dataset: 150 rows, 4 features, 3 classes
+Train: 120 | Test: 30
+Test class counts: [10, 10, 10]
+  Logistic Regression      CV=0.9600 (+/-0.0322)  Test acc=0.9333
+  K-Nearest Neighbors      CV=0.9542 (+/-0.0384)  Test acc=0.9333
+  Decision Tree            CV=0.9417 (+/-0.0417)  Test acc=0.9333
+  Random Forest            CV=0.9508 (+/-0.0370)  Test acc=0.9000
+  Support Vector Machine   CV=0.9633 (+/-0.0350)  Test acc=0.9667
+
+Best model (by CV accuracy): Support Vector Machine
+                 precision    recall  f1-score   support
+
+    Iris-setosa     1.0000    1.0000    1.0000        10
+Iris-versicolor     1.0000    0.9000    0.9474        10
+ Iris-virginica     0.9091    1.0000    0.9524        10
+
+       accuracy                         0.9667        30
+      macro avg     0.9697    0.9667    0.9666        30
+   weighted avg     0.9697    0.9667    0.9666        30
+
+Example predictions:
+  [5.1, 3.5, 1.4, 0.2] -> Iris-setosa
+  [6.0, 2.7, 5.1, 1.6] -> Iris-virginica
+
+Comparison table:
+                 Model  Accuracy  Precision  Recall     F1  CV Score  CV Std
+Support Vector Machine    0.9667     0.9697  0.9667 0.9666    0.9633  0.0350
+   Logistic Regression    0.9333     0.9333  0.9333 0.9333    0.9600  0.0322
+   K-Nearest Neighbors    0.9333     0.9444  0.9333 0.9327    0.9542  0.0384
+         Random Forest    0.9000     0.9024  0.9000 0.8997    0.9508  0.0370
+         Decision Tree    0.9333     0.9333  0.9333 0.9333    0.9417  0.0417
+
+Done in 20.7s
